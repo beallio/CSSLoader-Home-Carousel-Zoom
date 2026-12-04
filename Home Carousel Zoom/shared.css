@@ -42,9 +42,12 @@
   z-index: 20;
 }
 
-/* Keep the wide first card inside the left edge of the screen. */
+/* Keep the first card inside the left edge of the screen, whether wide or portrait. */
 .gamepadhomerecentgames_RecentGamesContainer_2_cRk
-  .basicgamecarousel_BasicGameCarouselItemMediaContainer_1HIFN.basicgamecarousel_Featured_2eJEJ {
+  .basicgamecarousel_BasicGameCarouselItemMediaContainer_1HIFN.basicgamecarousel_Featured_2eJEJ,
+.gamepadhomerecentgames_RecentGamesContainer_2_cRk
+  [role="listitem"][aria-posinset="1"]
+  .basicgamecarousel_BasicGameCarouselItemMediaContainer_1HIFN:not(.basicgamecarousel_TextBoxCarouselContents_3bvCH) {
   transform-origin: left bottom;
 }
 
